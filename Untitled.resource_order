@@ -1,0 +1,15 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_bullet","order":2,"path":"objects/obj_bullet/obj_bullet.yy",},
+    {"name":"obj_game","order":3,"path":"objects/obj_game/obj_game.yy",},
+    {"name":"obj_rock","order":1,"path":"objects/obj_rock/obj_rock.yy",},
+    {"name":"speed_high","order":6,"path":"sprites/speed_high/speed_high.yy",},
+    {"name":"speed_low","order":5,"path":"sprites/speed_low/speed_low.yy",},
+    {"name":"speed_medium","order":4,"path":"sprites/speed_medium/speed_medium.yy",},
+    {"name":"speed_ultra","order":7,"path":"sprites/speed_ultra/speed_ultra.yy",},
+    {"name":"spr_bullet","order":1,"path":"sprites/spr_bullet/spr_bullet.yy",},
+    {"name":"spr_player","order":2,"path":"sprites/spr_player/spr_player.yy",},
+    {"name":"spr_rock_big","order":3,"path":"sprites/spr_rock_big/spr_rock_big.yy",},
+  ],
+}

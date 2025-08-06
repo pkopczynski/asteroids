@@ -1,0 +1,1 @@
+motion_set(obj_player.image_angle, 10);
