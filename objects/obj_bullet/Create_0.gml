@@ -1,1 +1,1 @@
-motion_set(obj_player.image_angle, 10);
+motion_set(obj_player.image_angle, obj_player.speed + 10);
